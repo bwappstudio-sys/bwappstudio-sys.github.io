@@ -3,7 +3,7 @@
 
 [English version](https://bwappstudio-sys.github.io/privacy-capybara-en)
 
-Stand: 19. November 2026
+Stand: 10. Dezember 2026
 
 App: „Capybara Care“ (Android, Paketname `app.capybaracare.game`)
 
@@ -14,6 +14,7 @@ App: „Capybara Care“ (Android, Paketname `app.capybaracare.game`)
 - Dein **Spielstand** bleibt **nur auf deinem Gerät**. Wir betreiben keinen eigenen Server und keine Benutzerkonten.
 - Die App bietet **freiwillige Werbe-Videos** an (Belohnungs-Videos, höchstens 6 pro Tag, nur nach deinem Antippen). Dafür nutzt die App **Google AdMob**. Dabei verarbeitet Google Daten wie die Werbe-ID (siehe unten). In der EU, im EWR, in der Schweiz und im Vereinigten Königreich fragt Google dich vorher gesondert nach deiner Einwilligung.
 - Mit dem Kauf **„Capy Plus“** gibt es **keine Werbung**: Die App startet das Werbe-SDK dann nicht, und die Belohnungen gibt es ohne Video.
+- Die App kann **anonyme Statistik und Absturzberichte** (**Google Firebase**) senden – nur nach Googles Einwilligungs-Abfrage (in EU, EWR, Schweiz und UK nur mit deiner Einwilligung) und jederzeit abschaltbar in den Datenschutz-Einstellungen.
 - **Käufe** (einmalig, freiwillig) laufen vollständig über **Google Play**. Die App speichert nur, dass du ein Produkt gekauft hast.
 - Die App fragt **nicht nach deinem Alter**. Sie richtet sich an Personen **ab 13 Jahren** und Erwachsene.
 
@@ -53,9 +54,15 @@ Zwecke laut Google: Auslieferung von Werbung, Analyse und Betrugsvermeidung. Die
 
 Die App bietet freiwillige, einmalige Käufe an (Capy Plus sowie Kosmetik-Pakete für Hüte, Felle und Deko). Der Kauf wird vollständig von **Google Play** abgewickelt (Zahlungsmittel, Rechnung, Erstattung, Steuern). Wir erhalten keine Zahlungsdaten. Die App speichert lokal nur, **dass** ein Produkt gekauft wurde (Produkt-Kennung wie „capy_plus“). Zur Wiederherstellung fragt die App Google Play nach deinen Käufen. Für die Abwicklung gelten die Datenschutzhinweise von Google. Rechtsgrundlage für unsere Verarbeitung ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).
 
-## 5. Keine Konten, keine eigene Analyse
+## 5. Statistik, Absturzberichte, keine Konten
 
-Es gibt keine Benutzerkonten, keine Community-Funktionen und keine eigenen Tracking- oder Analyse-Dienste in der App. Die in Abschnitt 2 beschriebene Datenverarbeitung durch das Werbe-SDK von Google bleibt davon unberührt.
+Es gibt keine Benutzerkonten und keine Community-Funktionen.
+
+**Statistik und Absturzberichte (Google Firebase):** Die App nutzt **Firebase Analytics** und **Firebase Crashlytics** von Google (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland), um zu verstehen, wie die App genutzt wird, und um Abstürze zu beheben. Dabei können folgende Daten an Google übermittelt werden: eine App-Installations-Kennung von Firebase (keine Werbe-ID), der ungefähre Ort (aus der IP-Adresse), Geräte- und Systemangaben (Modell, Android-Version, Sprache), die App-Version, einzelne Ereignisse (z. B. Einrichtung abgeschlossen, Werbe-Video angesehen, App geteilt) und bei Abstürzen das Fehlerprotokoll. Es werden **keine Namen, keine Spielstände, keine E-Mail-Adressen und keine Nutzer-Kennungen** gesendet. Die Statistikdaten werden bei Google höchstens 2 Monate aufbewahrt; Google kann Daten auch außerhalb des EWR verarbeiten (z. B. in den USA).
+
+**Wann das startet:** Erst nachdem Googles Einwilligungs-Werkzeug (siehe Abschnitt 2) das erlaubt hat – in der EU, im EWR, in der Schweiz und im Vereinigten Königreich also nur mit deiner Einwilligung. Davor und mit Capy Plus (dann startet das Werbe-SDK und mit ihm das Einwilligungs-Werkzeug nicht) wird nichts gesendet. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG); wo keine Einwilligung gesetzlich verlangt ist, unser berechtigtes Interesse an einer stabilen App (Art. 6 Abs. 1 lit. f DSGVO).
+
+**Abschalten:** In den **Einstellungen** unter **„Datenschutz-Einstellungen“** gibt es den Schalter **„Anonyme Statistik und Absturzberichte“**. Ist er aus, sendet die App nichts mehr und setzt die Statistik-Kennung auf dem Gerät zurück. Die in Abschnitt 2 beschriebene Datenverarbeitung durch das Werbe-SDK von Google bleibt davon unberührt.
 
 **Link zu Glimmer Deep:** Im Shop steht beim Bergmannshelm ein Link zu unserem Spiel „Glimmer Deep“ bei Google Play. Solange du ihn nur siehst, wird nichts übertragen. Der Link öffnet den Play Store; dabei gilt dessen Datenschutz.
 
