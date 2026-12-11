@@ -2,7 +2,7 @@
 
 [English version](privacy-en)
 
-Stand: 17. November 2026
+Stand: 10. Dezember 2026 (gilt ab Version 1.10)
 
 ## 1. Wer ist verantwortlich?
 
@@ -25,6 +25,11 @@ E-Mail: bw.appstudio@gmail.com
 - In der EU, im EWR, in der Schweiz und im Vereinigten Königreich fragt die App dich beim Start um
   deine **Einwilligung** für Werbung (Google „User Messaging Platform“). Du kannst sie jederzeit in den
   Einstellungen unter „Werbe-Einwilligung ändern“ ändern.
+- **Neu ab 1.10:** Mit deiner Einwilligung sendet die App **anonyme Nutzungsstatistik und
+  Absturzberichte** an Google Firebase (Abschnitt 5). Ohne Einwilligung wird nichts davon gesendet;
+  abschalten kannst du es jederzeit in den Einstellungen („Anonyme Statistik und Absturzberichte“).
+- **Erinnerungen** gibt es nur, wenn du ausdrücklich „Ja, gern“ tippst; sie werden **nur auf deinem
+  Gerät** geplant (Abschnitt 6).
 
 ## 3. Daten auf deinem Gerät
 
@@ -33,8 +38,10 @@ Karte, Lichterbogen), Einstellungen (Ton, Musik, Vibration, Sprache) und den Zei
 Tagesstollens. Diese Daten verlassen das Gerät nicht. Du kannst sie jederzeit in den Einstellungen
 mit „Spielstand löschen“ entfernen; beim Deinstallieren der App werden sie ebenfalls gelöscht.
 
-Die App verwendet keine eigenen Analyse- oder Tracking-Werkzeuge, fragt nicht nach deinem Standort,
-deinen Kontakten, Fotos oder Dateien und bietet keine Käufe an.
+Außerdem speichert die App auf dem Gerät, ob du Erinnerungen eingeschaltet hast, ob du die Statistik
+abgeschaltet hast und wann du beim Update-Hinweis „Später“ getippt hast. Auch das verlässt das Gerät nicht.
+
+Die App fragt nicht nach deinem Standort, deinen Kontakten, Fotos oder Dateien und bietet keine Käufe an.
 
 Kopierst du das Ergebnis des Tagesstollens, landet nur ein kurzer Text in der Zwischenablage deines
 Geräts – die App sendet ihn nirgendwohin.
@@ -83,28 +90,80 @@ EU-US Data Privacy Framework zertifiziert; außerdem verwendet Google Standardve
 Die Werbe-Videos sind immer freiwillig. Das Spiel ist vollständig ohne Werbung spielbar; ohne
 Internet oder ohne Einwilligung bleiben die Werbe-Tasten einfach ausgeblendet.
 
-## 5. Google Play
+## 5. Anonyme Statistik und Absturzberichte (Google Firebase)
+
+**Anbieter:** Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland – Dienste
+**Firebase Analytics** (Google Analytics for Firebase) und **Firebase Crashlytics**.
+
+**Wozu:** Wir möchten verstehen, wie weit Spieler im Spiel kommen, wo sie aufhören, welche
+Spielhallen-Spiele gespielt werden, wie oft freiwillige Videos angesehen werden, ob Spieler
+wiederkommen – und ob die App abstürzt oder ruckelt. Damit verbessern wir das Spiel und finden Fehler.
+
+**Welche Daten:**
+
+- **Spiel-Ereignisse in groben Stufen**, z. B. „Schicht beendet“ mit Land, Tiefe in Zehner-Metern,
+  Anzahl gespielter Schichten als Stufe (z. B. „6–10“), Dauer als Stufe; Spielhallen-Runde mit Medaille;
+  Video angesehen ja/nein; welcher Bildschirm geöffnet wurde; ein Leistungs-Urteil („flüssig“ /
+  „ruckelt“). **Keine Freitexte, kein Name, kein Spielstand, keine Nutzer-ID.**
+- **Absturzberichte:** Zeitpunkt, Gerätemodell, Android- und App-Version, Fehlermeldung und technischer
+  Ablauf (Stacktrace), dazu wenige technische Merkmale (Bildschirm der App, Land im Spiel,
+  WebView-Version, Leistungs-Urteil).
+- Automatisch durch Firebase: eine zufällige **Firebase-Installations-ID** (keine Werbe-ID – deren
+  Erfassung ist abgeschaltet), Gerätetyp, Betriebssystem, Sprache, ungefähres Land (aus der
+  IP-Adresse, die IP-Adresse selbst wird von Google Analytics nicht gespeichert), App-Starts und
+  Sitzungsdauer.
+
+**Rechtsgrundlage:** deine **Einwilligung** (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). In der
+EU, im EWR, in der Schweiz und im Vereinigten Königreich ist die Erfassung in der App standardmäßig
+**ausgeschaltet** und wird erst eingeschaltet, wenn du im Einwilligungs-Dialog von Google (siehe
+Abschnitt 4) dem Speichern von und Zugriff auf Informationen auf deinem Gerät und Google als Anbieter
+zugestimmt hast. Absturzberichte stehen hinter derselben Einwilligung. Außerhalb dieser Gebiete ist die
+Statistik eingeschaltet; du kannst sie dort ebenso abschalten.
+
+**Widerruf:** jederzeit in den Einstellungen der App mit dem Schalter **„Anonyme Statistik und
+Absturzberichte“** (die bis dahin auf dem Gerät gesammelten Statistik-Daten werden dabei gelöscht) oder
+über „Werbe-Einwilligung ändern“. Ein Widerruf gilt für die Zukunft.
+
+**Speicherdauer:** Statistik-Daten in Google Analytics **2 Monate**; Absturzberichte in Crashlytics
+**90 Tage**. Google-Signale und Werbe-Personalisierung sind für die Statistik ausgeschaltet; sie ist nicht
+mit Google Ads verknüpft.
+
+**Übermittlung in Drittländer:** Google kann Daten auch in den USA verarbeiten (EU-US Data Privacy
+Framework, Standardvertragsklauseln). Mehr: https://firebase.google.com/support/privacy
+
+## 6. Erinnerungen
+
+Wenn du in der App „Ja, gern“ tippst (oder in den Einstellungen „Erinnerungen“ einschaltest), plant die
+App höchstens drei Benachrichtigungen **lokal auf deinem Gerät** (Android-Funktion). Dafür wird nichts
+an uns oder an Dritte gesendet. Abschalten: in den Einstellungen der App oder in den
+Android-Einstellungen.
+
+## 7. Google Play und Update-Hinweis
 
 Die App wird über Google Play verteilt. Beim Herunterladen und Aktualisieren verarbeitet Google als
 Betreiber des Stores Daten nach seinen eigenen Bestimmungen. Darauf haben wir keinen Einfluss.
 
-## 6. Kinder
+Ab Version 1.10 fragt die App über Google Play (In-App-Updates), ob es eine neuere Version gibt, und
+bietet sie dir an. Diese Abfrage läuft über die Play-Dienste auf deinem Gerät nach den Bestimmungen von
+Google; die App selbst sendet dabei keine Daten.
+
+## 8. Kinder
 
 Die App richtet sich nicht speziell an Kinder unter 13 Jahren. Wir erheben selbst keine
 personenbezogenen Daten.
 
-## 7. Deine Rechte
+## 9. Deine Rechte
 
 Du hast nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17),
 Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20), Widerspruch (Art. 21) und
 auf Widerruf einer Einwilligung (Art. 7 Abs. 3). Da wir selbst keine Daten über dich speichern,
-betreffen diese Rechte vor allem die Werbedaten bei Google; wende dich dafür an Google (Link oben) oder
+betreffen diese Rechte vor allem die Werbe- und Statistikdaten bei Google; wende dich dafür an Google (Link oben) oder
 an uns unter bw.appstudio@gmail.com – wir helfen dir weiter.
 
 Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, z. B. bei der
 Behörde deines Wohnorts oder der für uns zuständigen Behörde: Sächsische Datenschutz- und Transparenzbeauftragte, Postfach 11 01 32, 01330 Dresden, www.datenschutz.sachsen.de.
 
-## 8. Änderungen
+## 10. Änderungen
 
 Wenn sich die App ändert (z. B. neue Funktionen), passen wir diese Erklärung an. Es gilt die jeweils
 aktuelle Fassung unter https://bwappstudio-sys.github.io/privacy-de.
