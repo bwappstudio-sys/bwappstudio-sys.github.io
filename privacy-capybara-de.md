@@ -3,7 +3,7 @@
 
 [English version](https://bwappstudio-sys.github.io/privacy-capybara-en)
 
-Stand: 15. Dezember 2026
+Stand: 16. Dezember 2026
 
 App: „Capybara Care“ (Android, Paketname `app.capybaracare.game`)
 
@@ -12,7 +12,7 @@ App: „Capybara Care“ (Android, Paketname `app.capybaracare.game`)
 ## Kurzfassung
 
 - Dein **Spielstand** bleibt **nur auf deinem Gerät**. Wir betreiben keinen eigenen Server und keine Benutzerkonten.
-- Die App bietet **freiwillige Werbe-Videos** an (Belohnungs-Videos, höchstens 8 pro Tag, nur nach deinem Antippen). Dafür nutzt die App **Google AdMob**. Dabei verarbeitet Google Daten wie die Werbe-ID (siehe unten). In der EU, im EWR, in der Schweiz und im Vereinigten Königreich fragt Google dich vorher gesondert nach deiner Einwilligung.
+- Die App bietet **freiwillige Werbe-Videos** an (Belohnungs-Videos, höchstens 12 pro Tag, nur nach deinem Antippen). Dafür nutzt die App **Google AdMob**. Dabei verarbeitet Google Daten wie die Werbe-ID (siehe unten). In der EU, im EWR, in der Schweiz und im Vereinigten Königreich fragt Google dich vorher gesondert nach deiner Einwilligung.
 - Mit dem Kauf **„Capy Plus“** gibt es **keine Werbung**: Die App startet das Werbe-SDK dann nicht, und die Belohnungen gibt es ohne Video.
 - Die App kann **anonyme Statistik und Absturzberichte** (**Google Firebase**) senden – nur nach Googles Einwilligungs-Abfrage (in EU, EWR, Schweiz und UK nur mit deiner Einwilligung) und jederzeit abschaltbar in den Datenschutz-Einstellungen.
 - **Käufe** (einmalig, freiwillig) laufen vollständig über **Google Play**. Die App speichert nur, dass du ein Produkt gekauft hast.
@@ -24,7 +24,7 @@ Spielstand (Name des Capybaras, Münzen, Level, Einstellungen, welche Käufe du 
 
 ## 2. Werbung (Google AdMob)
 
-Die App bietet an einzelnen Stellen freiwillige Belohnungs-Videos an (z. B. Tagesbelohnung verdoppeln, Münzen aus einem Minispiel verdoppeln, eine Tagesaufgabe tauschen), höchstens 8 pro Tag. Vorher steht am Knopf, was es gibt. Nichts passiert ohne dein Antippen. Die Werbung wird von **Google AdMob** (Google Mobile Ads SDK) ausgeliefert. Anbieter: Google (für Nutzer im EWR und in der Schweiz: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).
+Die App bietet an einzelnen Stellen freiwillige Belohnungs-Videos an (z. B. Tagesbelohnung verdoppeln, Münzen aus einem Minispiel verdoppeln, eine Tagesaufgabe tauschen, eine Truhe öffnen), höchstens 12 pro Tag. Vorher steht am Knopf, was es gibt. Nichts passiert ohne dein Antippen. Die Werbung wird von **Google AdMob** (Google Mobile Ads SDK) ausgeliefert. Anbieter: Google (für Nutzer im EWR und in der Schweiz: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).
 
 **Welche Daten Google dabei verarbeiten kann** (nach Googles eigener Übersicht für Entwickler, Stand 5.11.2026, SDK-Version 25.5.0 – bei anderer SDK-Version können Einzelheiten abweichen):
 
@@ -52,7 +52,7 @@ Zwecke laut Google: Auslieferung von Werbung, Analyse und Betrugsvermeidung. Die
 
 ## 4. Käufe (Google Play)
 
-Die App bietet freiwillige, einmalige Käufe an (Capy Plus sowie Kosmetik-Pakete für Hüte, Felle und Deko). Der Kauf wird vollständig von **Google Play** abgewickelt (Zahlungsmittel, Rechnung, Erstattung, Steuern). Wir erhalten keine Zahlungsdaten. Die App speichert lokal nur, **dass** ein Produkt gekauft wurde (Produkt-Kennung wie „capy_plus“). Zur Wiederherstellung fragt die App Google Play nach deinen Käufen. Für die Abwicklung gelten die Datenschutzhinweise von Google. Rechtsgrundlage für unsere Verarbeitung ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).
+Die App bietet freiwillige Käufe an: einmalige Käufe (Capy Plus, Starter-Paket sowie Kosmetik-Pakete für Hüte, Felle und Deko) und Münz-Pakete, die man mehrmals kaufen kann. Der Kauf wird vollständig von **Google Play** abgewickelt (Zahlungsmittel, Rechnung, Erstattung, Steuern). Wir erhalten keine Zahlungsdaten. Die App speichert lokal nur, **dass** ein Produkt gekauft wurde (Produkt-Kennung wie „capy_plus“), bei Münz-Paketen zusätzlich eine Kennung des Kaufs, damit jedes Paket nur einmal gutgeschrieben wird. Zur Wiederherstellung fragt die App Google Play nach deinen Käufen. Für die Abwicklung gelten die Datenschutzhinweise von Google. Rechtsgrundlage für unsere Verarbeitung ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).
 
 ## 5. Statistik, Absturzberichte, keine Konten
 
