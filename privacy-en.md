@@ -2,7 +2,7 @@
 
 [Deutsche Fassung](privacy-de)
 
-Last updated: 10 December 2026 (applies from version 1.10)
+Last updated: 29 December 2026 (applies from version 1.10; more detailed statistics in section 5 from version 2.1)
 
 ## 1. Who is responsible?
 
@@ -97,7 +97,9 @@ this to improve the game and find bugs.
 **What data:**
 
 - **Game events in coarse ranges**, e.g. "shift finished" with land, depth in tens of metres, number of
-  shifts played as a range (e.g. "6–10"), duration as a range; arcade round with medal; video watched
+  shifts played (the first ten one by one, then as a range), duration as a range; which parts of the game were
+  used (e.g. shift card, camp fire, guardian fight won or lost); what was bought with in-game taler; whether
+  "Report a problem" was tapped (never the content of the e-mail); arcade round with medal; video watched
   yes/no; which screen was opened; a performance verdict ("smooth" / "stutters"). **No free text, no name,
   no game save, no user ID.**
 - **Crash reports:** time, device model, Android and app version, error message and technical trace

@@ -2,7 +2,7 @@
 
 [English version](privacy-en)
 
-Stand: 10. Dezember 2026 (gilt ab Version 1.10)
+Stand: 29. Dezember 2026 (gilt ab Version 1.10; genauere Statistik in Abschnitt 5 ab Version 2.1)
 
 ## 1. Wer ist verantwortlich?
 
@@ -102,7 +102,9 @@ wiederkommen – und ob die App abstürzt oder ruckelt. Damit verbessern wir das
 **Welche Daten:**
 
 - **Spiel-Ereignisse in groben Stufen**, z. B. „Schicht beendet“ mit Land, Tiefe in Zehner-Metern,
-  Anzahl gespielter Schichten als Stufe (z. B. „6–10“), Dauer als Stufe; Spielhallen-Runde mit Medaille;
+  Anzahl gespielter Schichten (die ersten zehn einzeln, danach als Stufe), Dauer als Stufe; welche
+  Spielteile benutzt wurden (z. B. Schichtkarte, Lagerfeuer, Wächterkampf gewonnen oder verloren); was mit
+  Spiel-Talern gekauft wurde; ob „Problem melden“ angetippt wurde (nie der Inhalt der E-Mail); Spielhallen-Runde mit Medaille;
   Video angesehen ja/nein; welcher Bildschirm geöffnet wurde; ein Leistungs-Urteil („flüssig“ /
   „ruckelt“). **Keine Freitexte, kein Name, kein Spielstand, keine Nutzer-ID.**
 - **Absturzberichte:** Zeitpunkt, Gerätemodell, Android- und App-Version, Fehlermeldung und technischer
