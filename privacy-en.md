@@ -2,7 +2,7 @@
 
 [Deutsche Fassung](privacy-de)
 
-Last updated: 29 December 2026 (applies from version 1.10; more detailed statistics in section 5 from version 2.1)
+Last updated: 30 December 2026 (applies from version 1.10; more detailed statistics in section 5 from version 2.1, extended from version 2.2)
 
 ## 1. Who is responsible?
 
@@ -98,7 +98,9 @@ this to improve the game and find bugs.
 
 - **Game events in coarse ranges**, e.g. "shift finished" with land, depth in tens of metres, number of
   shifts played (the first ten one by one, then as a range), duration as a range; which parts of the game were
-  used (e.g. shift card, camp fire, guardian fight won or lost); what was bought with in-game taler; whether
+  used (e.g. shift card, camp fire, guardian fight won or lost, from version 2.2 also chest found or opened, weekend event,
+  daily mine by a friend's code); from version 2.2, whether you answered the question about reminders with yes or no, switched
+  them off or tapped a reminder; what was bought with in-game taler; whether
   "Report a problem" was tapped (never the content of the e-mail); arcade round with medal; video watched
   yes/no; which screen was opened; a performance verdict ("smooth" / "stutters"). **No free text, no name,
   no game save, no user ID.**
@@ -129,7 +131,8 @@ standard contractual clauses). More: https://firebase.google.com/support/privacy
 
 If you tap "Yes, please" in the app (or switch on "Reminders" in the settings), the app schedules at most
 three notifications **locally on your device** (an Android feature). Nothing is sent to us or to third
-parties for this. Switch off: in the app settings or in Android's settings.
+parties for scheduling and showing them. Only if the anonymous statistics are on, they count from version 2.2 your answer to
+the question and whether you tapped a reminder (section 5). Switch off: in the app settings or in Android's settings.
 
 ## 7. Google Play and update note
 

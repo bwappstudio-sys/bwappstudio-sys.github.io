@@ -2,7 +2,7 @@
 
 [English version](privacy-en)
 
-Stand: 29. Dezember 2026 (gilt ab Version 1.10; genauere Statistik in Abschnitt 5 ab Version 2.1)
+Stand: 30. Dezember 2026 (gilt ab Version 1.10; genauere Statistik in Abschnitt 5 ab Version 2.1, erweitert ab Version 2.2)
 
 ## 1. Wer ist verantwortlich?
 
@@ -103,7 +103,9 @@ wiederkommen – und ob die App abstürzt oder ruckelt. Damit verbessern wir das
 
 - **Spiel-Ereignisse in groben Stufen**, z. B. „Schicht beendet“ mit Land, Tiefe in Zehner-Metern,
   Anzahl gespielter Schichten (die ersten zehn einzeln, danach als Stufe), Dauer als Stufe; welche
-  Spielteile benutzt wurden (z. B. Schichtkarte, Lagerfeuer, Wächterkampf gewonnen oder verloren); was mit
+  Spielteile benutzt wurden (z. B. Schichtkarte, Lagerfeuer, Wächterkampf gewonnen oder verloren, ab Version 2.2 auch Truhe gefunden oder geöffnet,
+  Wochenend-Ereignis, Tagesstollen per Freundes-Code); ab Version 2.2, ob du die Frage nach Erinnerungen mit Ja oder Nein
+  beantwortet, sie abgeschaltet oder eine Erinnerung angetippt hast; was mit
   Spiel-Talern gekauft wurde; ob „Problem melden“ angetippt wurde (nie der Inhalt der E-Mail); Spielhallen-Runde mit Medaille;
   Video angesehen ja/nein; welcher Bildschirm geöffnet wurde; ein Leistungs-Urteil („flüssig“ /
   „ruckelt“). **Keine Freitexte, kein Name, kein Spielstand, keine Nutzer-ID.**
@@ -136,8 +138,9 @@ Framework, Standardvertragsklauseln). Mehr: https://firebase.google.com/support/
 ## 6. Erinnerungen
 
 Wenn du in der App „Ja, gern“ tippst (oder in den Einstellungen „Erinnerungen“ einschaltest), plant die
-App höchstens drei Benachrichtigungen **lokal auf deinem Gerät** (Android-Funktion). Dafür wird nichts
-an uns oder an Dritte gesendet. Abschalten: in den Einstellungen der App oder in den
+App höchstens drei Benachrichtigungen **lokal auf deinem Gerät** (Android-Funktion). Zum Planen
+und Anzeigen wird nichts an uns oder an Dritte gesendet. Nur wenn die anonyme Statistik eingeschaltet ist, zählt sie ab
+Version 2.2 deine Antwort auf die Frage und ob du eine Erinnerung angetippt hast (Abschnitt 5). Abschalten: in den Einstellungen der App oder in den
 Android-Einstellungen.
 
 ## 7. Google Play und Update-Hinweis
